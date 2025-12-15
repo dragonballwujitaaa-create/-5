@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <title>Apps Script 部署狀態</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 50px; background-color: #f0f0f0; }
+    .container { background-color: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+    h1 { color: #4CAF50; }
+    a { color: #2196F3; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Apps Script API 已啟用！</h1>
+    <p>這個頁面只用於確認後端服務運行正常。</p>
+    <p>您的網站前端部署在 GitHub Pages 上。</p>
+    <p>請前往您的 GitHub Pages URL (您之前設定的網址) 存取完整的遊戲和排行榜。</p>
+    <p>如果您看到這個頁面，表示 Apps Script 後端（Google Sheet 連線）**已成功部署**。</p>
+  </div>
+</body>
+</html>
